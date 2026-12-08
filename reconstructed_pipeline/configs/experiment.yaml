@@ -1,0 +1,188 @@
+# ---------------------------------------------------------------------------
+# IEEE-CIS operational fraud pipeline configuration
+# ---------------------------------------------------------------------------
+
+project:
+  seed: 42
+  output_dir: artifacts
+  max_rows: 0
+
+data:
+  data_dir: "data"
+  transaction_file: train_transaction.csv
+  identity_file: train_identity.csv
+  expected_rows: 590540
+  expected_split_rows: [413378, 88581, 88581]
+  expected_holdout_fraud: 3083
+  expected_holdout_fraud_amount: 469608.521
+  assert_full_dataset: true
+
+split:
+  train_fraction: 0.70
+  validation_fraction: 0.15
+  holdout_fraction: 0.15
+  random_diagnostic_seed: 42
+  random_diagnostic: true
+
+features:
+  # Supported simulated label-arrival delays (days); retrains on matured labels for delay > 0.
+  label_delay_days: 0
+  label_delays_supported: [0, 7, 14, 30]
+  views: [base, row, static_graph, temporal_graph]
+  native_categorical: false
+  target_encoding_smoothing: 40.0
+  graph_risk_smoothing: 50.0
+  missing_token: "__nan__"
+  graph_delimiter: "|"
+  base_delimiter: "_"
+  # Retrain models using only matured labels when label_delay_days > 0.
+  retrain_on_mature_labels: true
+  # Strip isFraud from holdout before feature construction and scoring.
+  holdout_label_masking: true
+
+models:
+  # Random seed for model training.
+  seed: 42
+  num_threads: -1
+  native_categorical: false
+  early_stopping:
+    base: 100
+    graph: 80
+    domain: 0
+    xgboost: 80
+    catboost: 80
+  training_rounds:
+    base: 1800
+    graph: 1200
+  final_rounds:
+    base: 1200
+    graph: 1200
+    domain_classifier: 350
+    domain_fraud: 500
+    xgboost: 900
+    catboost: 600
+  base:
+    objective: binary
+    metric: auc
+    learning_rate: 0.025
+    num_leaves: 192
+    min_data_in_leaf: 50
+    feature_fraction: 0.86
+    bagging_fraction: 0.88
+    bagging_freq: 1
+    lambda_l1: 0.05
+    lambda_l2: 1.0
+    verbosity: -1
+    weighted: false
+  graph:
+    objective: binary
+    metric: auc
+    learning_rate: 0.03
+    num_leaves: 160
+    min_data_in_leaf: 55
+    feature_fraction: 0.86
+    bagging_fraction: 0.88
+    bagging_freq: 1
+    lambda_l1: 0.05
+    lambda_l2: 1.0
+    verbosity: -1
+    weighted: true
+  xgboost:
+    objective: binary:logistic
+    eval_metric: [auc, aucpr]
+    tree_method: hist
+    learning_rate: 0.035
+    max_depth: 8
+    min_child_weight: 25
+    subsample: 0.86
+    colsample_bytree: 0.86
+    reg_alpha: 0.05
+    reg_lambda: 2.0
+    max_bin: 256
+    nthread: -1
+    weighted: false
+  catboost:
+    learning_rate: 0.045
+    depth: 8
+    l2_leaf_reg: 6.0
+    loss_function: Logloss
+    eval_metric: PRAUC
+    random_strength: 1.0
+    bootstrap_type: Bernoulli
+    subsample: 0.85
+    thread_count: -1
+    allow_writing_files: false
+    verbose: 0
+  domain:
+    learning_rate: 0.04
+    num_leaves: 64
+    min_data_in_leaf: 80
+    feature_fraction: 0.80
+    bagging_fraction: 0.80
+    bagging_freq: 1
+    lambda_l2: 2.0
+    objective: binary
+    metric: auc
+    verbosity: -1
+    clip_low: 0.20
+    clip_high: 5.00
+    alphas: [0.75, 1.0]
+  enabled:
+    - base
+    - row
+    - static_graph
+    - temporal_graph
+    - domain
+
+budget:
+  rate: 0.03
+  # Fixed 3% alert budget convention: round(88,581 * 0.03) = 2,657.
+  convention: round
+  review_cost: 5.0
+  daily_quota_convention: ceil
+  min_mature_rows: 2000
+
+blend:
+  step: 0.025
+  units: 40
+  expected_candidates: 4279
+  reference_winner: local_3_18_9_10_0
+  selection_metric: val_net_savings
+  grid:
+    # Inclusive integer bounds in units of 1/40.
+    base_units: [0, 6]
+    graph_row_units: [10, 22]
+    graph_temporal_units: [6, 18]
+    domain075_units: [6, 18]
+    domain100_units: [0, 6]
+
+amount:
+  alphas: [0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5]
+  budget: 0.05
+  convention: round
+
+bootstrap:
+  B: 5000
+  # Seed for entity-clustered and day-blocked bootstrap.
+  seed: 20260702
+  # 95% percentile intervals with full_card entity clustering.
+  confidence: 0.95
+  cluster_column: full_card
+  day_seconds: 86400
+
+policy:
+  expected_benefit:
+    # Calibrated expected-benefit ranking (Ei > 0).
+    enabled: true
+    calibration: isotonic
+    require_positive_benefit: false
+  net_savings_costs: [0.0, 1.0, 5.0, 10.0, 15.0, 25.0, 50.0]
+  recovery_rates: [0.50, 0.75, 1.00]
+  expanding_folds:
+    enabled: true
+    train_fractions: [0.50, 0.60, 0.70, 0.80]
+    eval_fraction: 0.10
+
+reporting:
+  save_candidate_table: true
+  save_scores: true

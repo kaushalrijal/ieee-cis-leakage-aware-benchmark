@@ -1,0 +1,40 @@
+[
+  {
+    "experiment": "final_xgb_unweighted",
+    "auc": 0.9188182408843565,
+    "pr_auc": 0.6073876960953193,
+    "best_budget_policy": {
+      "experiment": "final_xgb_unweighted",
+      "policy": "fixed_budget_0.0300",
+      "threshold": 0.26545146107673645,
+      "alerts": 2658,
+      "alert_rate": 0.03000643478849866,
+      "precision": 0.6407072987208428,
+      "recall": 0.5523840415180019,
+      "f1": 0.593276432677234,
+      "fpr": 0.01116985192636085,
+      "tp": 1703,
+      "fp": 955,
+      "fn": 1380,
+      "tn": 84543
+    },
+    "fixed_3pct_policy": {
+      "experiment": "final_xgb_unweighted",
+      "policy": "fixed_budget_0.0300",
+      "threshold": 0.26545146107673645,
+      "alerts": 2658,
+      "alert_rate": 0.03000643478849866,
+      "precision": 0.6407072987208428,
+      "recall": 0.5523840415180019,
+      "f1": 0.593276432677234,
+      "fpr": 0.01116985192636085,
+      "tp": 1703,
+      "fp": 955,
+      "fn": 1380,
+      "tn": 84543
+    },
+    "selected_rounds": 599,
+    "weighted": false,
+    "features": 479
+  }
+]

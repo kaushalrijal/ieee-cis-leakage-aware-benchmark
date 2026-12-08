@@ -1,0 +1,26 @@
+[
+  {
+    "experiment": "row",
+    "val_auc": 0.9259935675403385,
+    "val_pr_auc": 0.6188669753104007,
+    "test_auc": 0.8994129276379308,
+    "test_pr_auc": 0.5365585387998195,
+    "test_brier": 0.024082757643785854,
+    "test_ece_10bin": 0.017200108265138174,
+    "best_policy": "static_0.50",
+    "best_threshold": 0.5,
+    "best_alerts": 2169,
+    "best_alert_rate": 0.02448606360280421,
+    "best_precision": 0.6325495620101429,
+    "best_recall": 0.4450210833603633,
+    "best_f1": 0.5224676313785225,
+    "best_fpr": 0.00932185548199958,
+    "best_captured_fraud_amount": 180137.3671298027,
+    "best_captured_amount_rate": 0.3835904996539605,
+    "best_tp": 1372,
+    "best_fp": 797,
+    "best_fn": 1711,
+    "best_tn": 84701,
+    "features": 436
+  }
+]

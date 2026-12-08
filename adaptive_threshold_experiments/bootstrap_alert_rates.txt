@@ -1,0 +1,17 @@
+rows=1000
+model=fraud_model_SMOTE.joblib
+features=453 extra_bootstrap_cols=0
+score_min=0.000006 p50=0.001670 p90=0.081351 p95=0.238203 p99=0.992423 max=0.999977
+window_drift=1.097832 drift_only_threshold=0.060
+
+policy,threshold_or_shap,alert_rate_percent,alerts
+static,0.500,3.50,35
+static,0.100,9.10,91
+static,0.080,10.20,102
+static,0.070,10.80,108
+static,0.060,11.80,118
+static,0.060,11.80,118
+current_risk_shap,0,100.00,1000
+current_risk_shap,5,100.00,1000
+current_risk_shap,11,100.00,1000
+current_risk_shap,21,100.00,1000

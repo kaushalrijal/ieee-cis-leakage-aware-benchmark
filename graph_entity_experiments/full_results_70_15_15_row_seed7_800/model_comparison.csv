@@ -1,0 +1,2 @@
+experiment,val_auc,val_pr_auc,test_auc,test_pr_auc,test_brier,test_ece_10bin,best_policy,best_threshold,best_alerts,best_alert_rate,best_precision,best_recall,best_f1,best_fpr,best_captured_fraud_amount,best_captured_amount_rate,best_tp,best_fp,best_fn,best_tn,features
+row,0.9259935675403385,0.6188669753104007,0.8994129276379308,0.5365585387998195,0.024082757643785854,0.017200108265138174,static_0.50,0.5,2169,0.02448606360280421,0.6325495620101429,0.4450210833603633,0.5224676313785225,0.00932185548199958,180137.3671298027,0.3835904996539605,1372,797,1711,84701,436

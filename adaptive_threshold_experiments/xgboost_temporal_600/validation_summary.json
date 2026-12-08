@@ -1,0 +1,78 @@
+[
+  {
+    "experiment": "validation_xgb_unweighted",
+    "auc": 0.9207315910412204,
+    "pr_auc": 0.6091558321746082,
+    "best_budget_policy": {
+      "experiment": "validation_xgb_unweighted",
+      "policy": "fixed_budget_0.0275",
+      "threshold": 0.26047956943511963,
+      "alerts": 2436,
+      "alert_rate": 0.02750025400480916,
+      "precision": 0.659688013136289,
+      "recall": 0.5282708744247205,
+      "f1": 0.5867104782767433,
+      "fpr": 0.009691485755035714,
+      "tp": 1607,
+      "fp": 829,
+      "fn": 1435,
+      "tn": 84710
+    },
+    "fixed_3pct_policy": {
+      "experiment": "validation_xgb_unweighted",
+      "policy": "fixed_budget_0.0300",
+      "threshold": 0.2198382467031479,
+      "alerts": 2658,
+      "alert_rate": 0.03000643478849866,
+      "precision": 0.6207674943566591,
+      "recall": 0.5424063116370809,
+      "f1": 0.5789473684210527,
+      "fpr": 0.011784098481394452,
+      "tp": 1650,
+      "fp": 1008,
+      "fn": 1392,
+      "tn": 84531
+    },
+    "selected_rounds": 599,
+    "weighted": false,
+    "features": 479
+  },
+  {
+    "experiment": "validation_xgb_weighted",
+    "auc": 0.9138719085416813,
+    "pr_auc": 0.6045317648384471,
+    "best_budget_policy": {
+      "experiment": "validation_xgb_weighted",
+      "policy": "fixed_budget_0.0275",
+      "threshold": 0.7365954518318176,
+      "alerts": 2436,
+      "alert_rate": 0.02750025400480916,
+      "precision": 0.6588669950738916,
+      "recall": 0.5276134122287969,
+      "f1": 0.5859802847754655,
+      "fpr": 0.00971486690281626,
+      "tp": 1605,
+      "fp": 831,
+      "fn": 1437,
+      "tn": 84708
+    },
+    "fixed_3pct_policy": {
+      "experiment": "validation_xgb_weighted",
+      "policy": "fixed_budget_0.0300",
+      "threshold": 0.70236736536026,
+      "alerts": 2658,
+      "alert_rate": 0.03000643478849866,
+      "precision": 0.6222723852520692,
+      "recall": 0.5437212360289283,
+      "f1": 0.5803508771929824,
+      "fpr": 0.011737336185833362,
+      "tp": 1654,
+      "fp": 1004,
+      "fn": 1388,
+      "tn": 84535
+    },
+    "selected_rounds": 597,
+    "weighted": true,
+    "features": 479
+  }
+]

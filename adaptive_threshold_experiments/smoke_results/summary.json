@@ -1,0 +1,17 @@
+{
+  "val_auc": 0.8821726708272812,
+  "val_average_precision": 0.5097675160658586,
+  "test_auc": 0.8250150654269974,
+  "test_average_precision": 0.4684593464137444,
+  "thresholds_from_validation": {
+    "static_0.50": 0.5,
+    "static_0.10": 0.1,
+    "static_0.08": 0.08,
+    "val_best_f1": 0.35153492848954115,
+    "val_fpr_1pct": 0.35436679204407723,
+    "val_budget_1pct": 0.46387344459561775,
+    "val_budget_2pct": 0.36409954127189315,
+    "val_budget_5pct": 0.2526860324865008,
+    "val_budget_10pct": 0.17366720793077225
+  }
+}

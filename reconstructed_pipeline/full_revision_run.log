@@ -1,0 +1,101 @@
+.venv/lib/python3.13/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 1] Operation not permitted.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+loading data/train_transaction.csv
+loading data/train_identity.csv
+{
+  "train": {
+    "name": "train",
+    "rows": 413378,
+    "frauds": 14538,
+    "fraud_rate": 0.03516878014795175,
+    "amount_total": 55642700.855000004,
+    "amount_fraud": 2117328.751,
+    "dt_min": 86400,
+    "dt_max": 10437996,
+    "transaction_id_min": 2987000,
+    "transaction_id_max": 3400377
+  },
+  "validation": {
+    "name": "validation",
+    "rows": 88581,
+    "frauds": 3042,
+    "fraud_rate": 0.03434145019812375,
+    "amount_total": 11947493.694000002,
+    "amount_fraud": 496907.588,
+    "dt_min": 10438003,
+    "dt_max": 13151840,
+    "transaction_id_min": 3400378,
+    "transaction_id_max": 3488958
+  },
+  "holdout": {
+    "name": "holdout",
+    "rows": 88581,
+    "frauds": 3083,
+    "fraud_rate": 0.03480430340592226,
+    "amount_total": 12148754.186,
+    "amount_fraud": 469608.52099999995,
+    "dt_min": 13151880,
+    "dt_max": 15811131,
+    "transaction_id_min": 3488959,
+    "transaction_id_max": 3577539
+  },
+  "random_split_seed": null,
+  "source_rows": 590540,
+  "max_rows": 0,
+  "random_diagnostic": {
+    "seed": 42,
+    "train": {
+      "name": "train",
+      "rows": 413378,
+      "frauds": 14464,
+      "fraud_rate": 0.034989767234831076,
+      "amount_total": 55969670.32,
+      "amount_fraud": 2143256.5640000002,
+      "dt_min": 86400,
+      "dt_max": 15811131,
+      "transaction_id_min": 2987000,
+      "transaction_id_max": 3577539
+    },
+    "validation": {
+      "name": "validation",
+      "rows": 88581,
+      "frauds": 3100,
+      "fraud_rate": 0.03499621815061921,
+      "amount_total": 11844471.741999999,
+      "amount_fraud": 460890.013,
+      "dt_min": 86522,
+      "dt_max": 15811088,
+      "transaction_id_min": 2987006,
+      "transaction_id_max": 3577538
+    },
+    "holdout": {
+      "name": "random_test",
+      "rows": 88581,
+      "frauds": 3099,
+      "fraud_rate": 0.03498492904798998,
+      "amount_total": 11924806.673,
+      "amount_fraud": 479698.283,
+      "dt_min": 86510,
+      "dt_max": 15811007,
+      "transaction_id_min": 2987005,
+      "transaction_id_max": 3577532
+    },
+    "label": "inflated / not deployable (temporal leakage diagnostic)"
+  }
+}
+
+=== label_delay_days=0 ===
+validation winner: local_0_21_6_8_5 weights={'domain075': 0.2, 'domain100': 0.125, 'graph_row': 0.525, 'graph_temporal': 0.15} net=260362.098
+wrote reconstructed_pipeline/artifacts/delay_0
+
+=== label_delay_days=7 ===
+validation winner: local_0_16_6_12_6 weights={'domain075': 0.3, 'domain100': 0.15, 'graph_row': 0.4, 'graph_temporal': 0.15} net=242315.605
+wrote reconstructed_pipeline/artifacts/delay_7
+
+=== label_delay_days=14 ===
+validation winner: local_0_10_6_18_6 weights={'domain075': 0.45, 'domain100': 0.15, 'graph_row': 0.25, 'graph_temporal': 0.15} net=229152.790
+wrote reconstructed_pipeline/artifacts/delay_14
+
+=== label_delay_days=30 ===
+validation winner: local_6_10_6_12_6 weights={'base': 0.15, 'domain075': 0.3, 'domain100': 0.15, 'graph_row': 0.25, 'graph_temporal': 0.15} net=205241.956
+wrote reconstructed_pipeline/artifacts/delay_30

@@ -1,0 +1,22 @@
+[
+  {
+    "experiment": "row",
+    "test_auc": 0.93417777603332,
+    "test_pr_auc": 0.6296125854958059,
+    "test_brier": 0.019808261703473034,
+    "best_policy": "fixed_budget_3pct",
+    "best_threshold": 0.14951113234331653,
+    "best_alerts": 2658,
+    "best_alert_rate": 0.03000643478849866,
+    "best_precision": 0.6482317531978932,
+    "best_recall": 0.5588712293220889,
+    "best_f1": 0.6002438599547117,
+    "best_fpr": 0.01093592832580879,
+    "best_captured_amount_rate": 0.46678527866559655,
+    "best_tp": 1723,
+    "best_fp": 935,
+    "best_fn": 1360,
+    "best_tn": 84563,
+    "features": 436
+  }
+]

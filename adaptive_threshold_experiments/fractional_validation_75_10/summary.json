@@ -1,0 +1,19 @@
+{
+  "train_frac": 0.75,
+  "val_frac": 0.1,
+  "train_rows": 442905,
+  "val_rows": 59054,
+  "features": 479,
+  "best_iteration": 251,
+  "val_auc": 0.9261666111036883,
+  "val_pr_auc": 0.5981222538780289,
+  "fixed_3pct": {
+    "alerts": 1772,
+    "precision": 0.6168171557562077,
+    "recall": 0.5418939018344076,
+    "f1": 0.5769332277645817,
+    "tp": 1093,
+    "fp": 679,
+    "fn": 924
+  }
+}

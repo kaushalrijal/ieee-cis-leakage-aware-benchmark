@@ -1,0 +1,31 @@
+{
+  "rows": {
+    "prefinal": 501959,
+    "final": 88581
+  },
+  "windows": 5,
+  "total_features": 479,
+  "selected_features": 180,
+  "rounds": 800,
+  "scale_pos_weight": false,
+  "baseline_fixed_3pct_f1": 0.6432055749128919,
+  "reduced_model": {
+    "policy": "fixed_budget_3pct",
+    "threshold": 0.30397379831873367,
+    "alerts": 2658,
+    "alert_rate": 0.03000643478849866,
+    "precision": 0.5744920993227991,
+    "recall": 0.495296788842037,
+    "f1": 0.5319630726354294,
+    "fpr": 0.013228379611218977,
+    "tp": 1527,
+    "fp": 1131,
+    "fn": 1556,
+    "tn": 84367,
+    "test_auc": 0.8924374878632689,
+    "test_pr_auc": 0.5233701430285496,
+    "test_brier": 0.02272874338254838,
+    "test_ece_10bin": 0.008934179325054959
+  },
+  "verdict": "Not publishable as a performance novelty yet: the stable-feature model did not beat the current validation-selected ensemble at the same fixed 3% alert budget. It is useful as an ablation/reporting lens for drift robustness, not as the headline method."
+}

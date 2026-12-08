@@ -1,0 +1,33 @@
+{
+  "review_cost_per_false_positive": 5.0,
+  "blend_weights_selected_on_validation": {
+    "base": 0.125,
+    "graph_row": 0.42500000000000004,
+    "graph_temporal": 0.44999999999999996
+  },
+  "policy_selection_metric": "validation net_savings",
+  "selected_policy_by_budget": {
+    "0.01": "score_x_amount",
+    "0.02": "score_x_amount",
+    "0.03": "score_x_amount",
+    "0.05": "score_x_amount"
+  },
+  "benchmark": {
+    "fixed_3pct_f1": 0.6432,
+    "fixed_3pct_captured_amount_rate": 0.4789,
+    "recomputed_score_policy_3pct": {
+      "policy": "score",
+      "budget": 0.03,
+      "alerts": 2657,
+      "precision_at_k": 0.6947685359427926,
+      "recall_at_k": 0.5987674343172235,
+      "f1_at_k": 0.6432055749128919,
+      "tp": 1846,
+      "fp": 811,
+      "captured_fraud_amount": 224886.51,
+      "captured_amount_rate": 0.4788808123011039,
+      "false_positive_review_cost": 4055.0,
+      "net_savings": 220831.51
+    }
+  }
+}

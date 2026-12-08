@@ -1,0 +1,104 @@
+{
+  "selection_rule": "highest validation F1 at fixed 3% alert budget; tie-break by validation PR-AUC then captured amount; final labels used only once for selected/current comparison",
+  "budget": 0.03,
+  "validation_rows": 88581,
+  "final_rows": 88581,
+  "sources": [
+    {
+      "name": "base_lgb_1200",
+      "validation_path": "tmp/adaptive_threshold_experiments/full_results_strong_unweighted_seed7/val_scores.csv",
+      "final_path": "tmp/adaptive_threshold_experiments/temporal_trainval_final_1200/test_scores.csv"
+    },
+    {
+      "name": "graph_row_1200",
+      "validation_path": "tmp/graph_entity_experiments/full_results_70_15_15_round1000_row_temporal_val_export/row_val_scores.csv",
+      "final_path": "tmp/graph_entity_experiments/graph_trainval_final_1200/row_test_scores.csv"
+    },
+    {
+      "name": "graph_temporal_1200",
+      "validation_path": "tmp/graph_entity_experiments/full_results_70_15_15_round1000_row_temporal_val_export/temporal_graph_val_scores.csv",
+      "final_path": "tmp/graph_entity_experiments/graph_trainval_final_1200/temporal_graph_test_scores.csv"
+    },
+    {
+      "name": "graph_row_seed7_800",
+      "validation_path": "tmp/graph_entity_experiments/full_results_70_15_15_row_seed7_800/row_val_scores.csv",
+      "final_path": "tmp/graph_entity_experiments/graph_trainval_final_row_seed7_800/row_test_scores.csv"
+    },
+    {
+      "name": "xgb_unweighted_600",
+      "validation_path": "tmp/adaptive_threshold_experiments/xgboost_temporal_600/validation_xgb_unweighted_scores.csv",
+      "final_path": "tmp/adaptive_threshold_experiments/xgboost_temporal_600/final_xgb_unweighted_scores.csv"
+    },
+    {
+      "name": "domain_alpha_000",
+      "validation_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/validation_domain_alpha_0.00_scores.csv",
+      "final_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/final_domain_alpha_0.00_scores.csv"
+    },
+    {
+      "name": "domain_alpha_075",
+      "validation_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/validation_domain_alpha_0.75_scores.csv",
+      "final_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/final_domain_alpha_0.75_scores.csv"
+    },
+    {
+      "name": "domain_alpha_100",
+      "validation_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/validation_domain_alpha_1.00_scores.csv",
+      "final_path": "tmp/adaptive_threshold_experiments/domain_adapted_temporal_500/final_domain_alpha_1.00_scores.csv"
+    }
+  ],
+  "selected": {
+    "name": "current_plus_domain_alpha_075_raw_a0.25",
+    "val_threshold": 0.2387451917628802,
+    "val_alerts": 2658,
+    "val_alert_rate": 0.03000643478849866,
+    "val_precision": 0.6835966892400301,
+    "val_recall": 0.5973044049967127,
+    "val_f1": 0.6375438596491229,
+    "val_fpr": 0.009831772641718983,
+    "val_tp": 1817,
+    "val_fp": 841,
+    "val_fn": 1225,
+    "val_tn": 84698,
+    "val_captured_amount_rate": 0.5577219621769994,
+    "val_auc": 0.9401116379862916,
+    "val_pr_auc": 0.6719046289687731,
+    "val_brier": 0.01755276897724289
+  },
+  "final_evaluation": [
+    {
+      "name": "current_linear",
+      "final_threshold": 0.13216085628805402,
+      "final_alerts": 2658,
+      "final_alert_rate": 0.03000643478849866,
+      "final_precision": 0.6945071482317532,
+      "final_recall": 0.5987674343172235,
+      "final_f1": 0.6430935377112001,
+      "final_fpr": 0.009497298182413624,
+      "final_tp": 1846,
+      "final_fp": 812,
+      "final_fn": 1237,
+      "final_tn": 84686,
+      "final_captured_amount_rate": 0.4788808123011039,
+      "final_auc": 0.943326324705063,
+      "final_pr_auc": 0.6673527634993223,
+      "final_brier": 0.01897810233008089
+    },
+    {
+      "name": "current_plus_domain_alpha_075_raw_a0.25",
+      "final_threshold": 0.15498733166377243,
+      "final_alerts": 2658,
+      "final_alert_rate": 0.03000643478849866,
+      "final_precision": 0.6978931527464259,
+      "final_recall": 0.6016866688290626,
+      "final_f1": 0.6462288799860652,
+      "final_fpr": 0.009392032562165196,
+      "final_tp": 1855,
+      "final_fp": 803,
+      "final_fn": 1228,
+      "final_tn": 84695,
+      "final_captured_amount_rate": 0.47765082610159887,
+      "final_auc": 0.9459785843285134,
+      "final_pr_auc": 0.6718447963117763,
+      "final_brier": 0.018552935016043572
+    }
+  ]
+}

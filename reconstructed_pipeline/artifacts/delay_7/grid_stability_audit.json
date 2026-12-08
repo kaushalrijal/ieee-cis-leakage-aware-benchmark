@@ -1,0 +1,152 @@
+{
+  "spearman_net_savings": 0.526057240534456,
+  "kendall_net_savings": 0.3506019418511943,
+  "spearman_f1": 0.9201506549540663,
+  "kendall_f1": 0.7687900573219884,
+  "neighbor_count": 10,
+  "neighbors": [
+    {
+      "selector": "local_0_15_6_13_6",
+      "weights": {
+        "domain075": 0.325,
+        "domain100": 0.15,
+        "graph_row": 0.375,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.5808036497631164,
+      "val_net_savings": 240358.14899999998,
+      "holdout_f1": 0.6142857142857143,
+      "holdout_net_savings": 212538.55599999998,
+      "holdout_tp": 1763
+    },
+    {
+      "selector": "local_0_15_7_12_6",
+      "weights": {
+        "domain075": 0.3,
+        "domain100": 0.15,
+        "graph_row": 0.375,
+        "graph_temporal": 0.175
+      },
+      "val_f1": 0.580101772240744,
+      "val_net_savings": 240668.72699999998,
+      "holdout_f1": 0.6139372822299651,
+      "holdout_net_savings": 211589.21000000002,
+      "holdout_tp": 1762
+    },
+    {
+      "selector": "local_0_16_6_13_5",
+      "weights": {
+        "domain075": 0.325,
+        "domain100": 0.125,
+        "graph_row": 0.4,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.5797508334795578,
+      "val_net_savings": 242315.605,
+      "holdout_f1": 0.6125435540069687,
+      "holdout_net_savings": 207342.56800000003,
+      "holdout_tp": 1758
+    },
+    {
+      "selector": "local_0_16_7_11_6",
+      "weights": {
+        "domain075": 0.275,
+        "domain100": 0.15,
+        "graph_row": 0.4,
+        "graph_temporal": 0.175
+      },
+      "val_f1": 0.5786980171959993,
+      "val_net_savings": 241833.093,
+      "holdout_f1": 0.6128919860627178,
+      "holdout_net_savings": 207910.238,
+      "holdout_tp": 1759
+    },
+    {
+      "selector": "local_0_16_7_12_5",
+      "weights": {
+        "domain075": 0.3,
+        "domain100": 0.125,
+        "graph_row": 0.4,
+        "graph_temporal": 0.175
+      },
+      "val_f1": 0.5786980171959993,
+      "val_net_savings": 241833.093,
+      "holdout_f1": 0.6128919860627178,
+      "holdout_net_savings": 207910.238,
+      "holdout_tp": 1759
+    },
+    {
+      "selector": "local_0_17_6_11_6",
+      "weights": {
+        "domain075": 0.275,
+        "domain100": 0.15,
+        "graph_row": 0.425,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.577996139673627,
+      "val_net_savings": 240791.71499999997,
+      "holdout_f1": 0.6121951219512195,
+      "holdout_net_savings": 207016.07,
+      "holdout_tp": 1757
+    },
+    {
+      "selector": "local_0_17_6_12_5",
+      "weights": {
+        "domain075": 0.3,
+        "domain100": 0.125,
+        "graph_row": 0.425,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.577996139673627,
+      "val_net_savings": 240791.71499999997,
+      "holdout_f1": 0.6121951219512195,
+      "holdout_net_savings": 207016.07,
+      "holdout_tp": 1757
+    },
+    {
+      "selector": "local_1_15_6_12_6",
+      "weights": {
+        "base": 0.025,
+        "domain075": 0.3,
+        "domain100": 0.15,
+        "graph_row": 0.375,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.5808036497631164,
+      "val_net_savings": 240527.149,
+      "holdout_f1": 0.6139372822299651,
+      "holdout_net_savings": 211715.613,
+      "holdout_tp": 1762
+    },
+    {
+      "selector": "local_1_16_6_11_6",
+      "weights": {
+        "base": 0.025,
+        "domain075": 0.275,
+        "domain100": 0.15,
+        "graph_row": 0.4,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.5790489559571854,
+      "val_net_savings": 241591.655,
+      "holdout_f1": 0.6128919860627178,
+      "holdout_net_savings": 207359.434,
+      "holdout_tp": 1759
+    },
+    {
+      "selector": "local_1_16_6_12_5",
+      "weights": {
+        "base": 0.025,
+        "domain075": 0.3,
+        "domain100": 0.125,
+        "graph_row": 0.4,
+        "graph_temporal": 0.15
+      },
+      "val_f1": 0.5790489559571854,
+      "val_net_savings": 241591.655,
+      "holdout_f1": 0.6128919860627178,
+      "holdout_net_savings": 207359.434,
+      "holdout_tp": 1759
+    }
+  ]
+}

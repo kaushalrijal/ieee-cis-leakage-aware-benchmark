@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------------------
+# Local environments and caches
+# ---------------------------------------------------------------------------
+# Recreate with: python -m venv .venv && pip install -r reconstructed_pipeline/requirements.txt
+.venv/
+reconstructed_pipeline/.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS metadata
+.DS_Store
+._*
+
+# ---------------------------------------------------------------------------
+# Internal manuscript drafts, renders & peer-review files (do not publish)
+# ---------------------------------------------------------------------------
+pcjet_first_draft_render/
+pcjet_second_draft/
+pdfs/
+pdf_extracts/
+build_pcjet_paper.py
+RECOVERY_REPORT.md
+reconstructed_pipeline/src/build_*.py
+
+# ---------------------------------------------------------------------------
+# Large, regenerable model artifacts
+# ---------------------------------------------------------------------------
+# LightGBM text model dumps: 45 files, ~1.3 GB. Retrain with the recovered
+# hyperparameters in the experiment scripts instead of committing these.
+*lightgbm*.txt
+
+# XGBoost booster dumps (~14 MB). The small *_summary.json / *_probe.json
+# result files are deliberately NOT matched and stay tracked.
+*xgb_*.json
+
+# ---------------------------------------------------------------------------
+# Raw data (too large for GitHub; obtain from Kaggle)
+# ---------------------------------------------------------------------------
+datasets/
+ieee-fraud-detection/
+reconstructed_pipeline/data/
+train_transaction.csv
+train_identity.csv
+test_transaction.csv
+test_identity.csv
+
+# ---------------------------------------------------------------------------
+# Intentionally tracked
+# ---------------------------------------------------------------------------
+# - all .py experiment and causal-rerun scripts
+# - FEATURE_MANIFEST.json, DATA_CHECKSUMS.sha256, LICENSE
+# - result summaries (.json), bootstrap intervals, and compact result tables (.csv)
+# - score exports (*_scores.csv) needed to reproduce the blends

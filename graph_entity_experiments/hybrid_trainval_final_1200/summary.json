@@ -1,0 +1,23 @@
+{
+  "train_rows": 501959,
+  "test_rows": 88581,
+  "features": 659,
+  "test_auc": 0.9042975301211159,
+  "test_pr_auc": 0.6098402372858973,
+  "test_brier": 0.02087622785071894,
+  "best_budget_policy": {
+    "policy": "fixed_budget_3pct",
+    "threshold": 0.09194348511503876,
+    "alerts": 2658,
+    "alert_rate": 0.03000643478849866,
+    "precision": 0.6429646350639578,
+    "recall": 0.554330197859228,
+    "f1": 0.5953666608604773,
+    "fpr": 0.011099674846195232,
+    "captured_amount_rate": 0.4133073752657802,
+    "tp": 1709,
+    "fp": 949,
+    "fn": 1374,
+    "tn": 84549
+  }
+}

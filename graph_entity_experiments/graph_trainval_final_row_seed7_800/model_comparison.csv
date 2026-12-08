@@ -1,0 +1,2 @@
+experiment,test_auc,test_pr_auc,test_brier,best_policy,best_threshold,best_alerts,best_alert_rate,best_precision,best_recall,best_f1,best_fpr,best_captured_amount_rate,best_tp,best_fp,best_fn,best_tn,features
+row,0.93417777603332,0.6296125854958059,0.019808261703473034,fixed_budget_3pct,0.14951113234331653,2658,0.03000643478849866,0.6482317531978932,0.5588712293220889,0.6002438599547117,0.01093592832580879,0.46678527866559655,1723,935,1360,84563,436
